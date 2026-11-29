@@ -12,7 +12,7 @@ def verify():
 
 @app.get("/")
 def home():
-    return jsonify({"status": "ok"})
+    return jsonify({"status": "ok", "version": 3})
 
 @app.post("/total")
 def total():
